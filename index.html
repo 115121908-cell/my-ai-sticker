@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>方碧蓮｜AI LINE 貼圖創作心得</title>
+<meta name="description" content="方碧蓮的 AI LINE 貼圖創作心得與作品：用手機完成，以孫子的照片製作的動態貼圖。">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{--bg:#ffefd2;--card:#fff8e8;--ink:#2b2220;--sub:#5f504a;--red:#6ab0af;--acc:#28615f;--gold:#f5a89a;--hl:#fff2a5;--line:#efd5a6;--tab:#fff8e8;--on-red:#1b2928;
+--f:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",system-ui,sans-serif;box-sizing:border-box}
+:root:not([data-theme=light]){color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b2d2c;--card:#254140;--ink:#ffefd2;--sub:#dccdb0;--red:#6ab0af;--acc:#fff2a5;--gold:#f5a89a;--hl:rgba(255,242,165,.14);--line:#3b5d5c;--tab:#182625;--on-red:#10201f}}
+:root[data-theme=dark]{--bg:#1b2d2c;--card:#254140;--ink:#ffefd2;--sub:#dccdb0;--red:#6ab0af;--acc:#fff2a5;--gold:#f5a89a;--hl:rgba(255,242,165,.14);--line:#3b5d5c;--tab:#182625;--on-red:#10201f}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.9 var(--f);padding-bottom:calc(88px + env(safe-area-inset-bottom,0px));-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:0 20px}
+section{padding:56px 0 24px}
+h1,h2,h3{line-height:1.35;margin:0 0 16px}
+h2{font-size:clamp(28px,6vw,40px);font-weight:900}
+h3{font-size:24px;font-weight:700}
+p{margin:0 0 20px}
+.sub{color:var(--sub)}
+a,button{font-family:inherit}
+:focus-visible{outline:4px solid var(--acc);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border:0;border-radius:28px;background:var(--red);color:var(--on-red);font-size:20px;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.next{margin:24px 0 0;text-align:center}
+/* hero */
+#home{text-align:center;padding-top:72px}
+.hero-img{width:min(300px,70vw);aspect-ratio:1;margin:0 auto 8px;display:block}
+.q{font-size:20px;color:var(--sub);margin:0 0 12px}
+.main-line{font-size:clamp(34px,9vw,60px);font-weight:900;line-height:1.3;margin:0 0 20px;color:var(--acc)}
+.byline{font-size:22px;font-weight:700;margin:0 0 28px}
+/* quote */
+.pull{margin:28px 0;padding:10px 16px 10px 20px;background:var(--hl);border-radius:0 16px 16px 0;border-left:8px solid var(--gold);font-size:28px;font-weight:700;line-height:1.5}
+/* wall */
+.wall{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:0;margin:24px 0;list-style:none}
+@media(min-width:700px){.wall{grid-template-columns:repeat(4,1fr)}}
+.wall button{display:block;width:100%;aspect-ratio:1;padding:6px;border:2px solid var(--line);border-radius:20px;background:var(--card);cursor:pointer}
+.wall img{width:100%;height:100%;object-fit:contain;display:block}
+.wall button:hover{border-color:var(--gold)}
+/* media */
+.fig{margin:0 0 32px}
+.fig figcaption{margin-top:10px;font-size:20px;color:var(--sub)}
+.crop{position:relative;width:100%;overflow:hidden;border-radius:20px;border:2px solid var(--line);background:var(--card)}
+.crop img{position:absolute;display:block}
+.full{display:block;width:100%;height:auto;border-radius:20px;border:2px solid var(--line)}
+.ph1{padding-bottom:100%}
+.ph1 img,.ph2 img{inset:0;width:100%;height:100%;object-fit:cover}
+.ph1 img{object-position:50% 27%}
+.ph2{padding-bottom:75%}
+.vids{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:700px){.vids{grid-template-columns:1fr 1.6fr;align-items:start}}
+video{width:100%;border-radius:20px;background:#000;display:block}
+.twoup{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:700px){.twoup{grid-template-columns:1fr 1fr}}
+/* tabbar */
+nav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--tab);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav ul{display:flex;max-width:860px;margin:0 auto;padding:0;list-style:none}
+nav li{flex:1}
+nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;color:var(--sub);text-decoration:none;font-size:16px;font-weight:700;line-height:1.3}
+nav a span{font-size:24px;line-height:1.2}
+nav a[aria-current=true]{color:var(--acc);box-shadow:inset 0 4px 0 var(--red)}
+#theme{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:20;min-height:56px;min-width:56px;border-radius:28px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;font-weight:700;padding:0 16px;cursor:pointer}
+footer{text-align:center;color:var(--sub);font-size:18px;padding:40px 20px 8px}
+/* lightbox */
+dialog{border:0;border-radius:24px;padding:20px;background:var(--card);color:var(--ink);width:min(520px,94vw);text-align:center}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+dialog img{width:100%;max-height:60vh;object-fit:contain}
+.lb-row{display:flex;gap:10px;justify-content:center;margin-top:12px}
+.lb-row .btn{padding:0 22px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* motion: one entrance only */
+@media(prefers-reduced-motion:no-preference){.hero-img{animation:pop .7s ease-out both}@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}dialog[open]{animation:pop .25s ease-out}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<button id="theme" type="button" aria-label="切換明亮／深色">切換明亮／深色</button>
+<main id="app"></main>
+<nav aria-label="章節選單"><ul id="menu"></ul></nav>
+<dialog id="lb" aria-label="貼圖放大檢視"><img id="lb-img" alt=""><p id="lb-cap" class="sub"></p>
+<div class="lb-row"><button class="btn alt" id="lb-prev" type="button">上一張</button><button class="btn alt" id="lb-next" type="button">下一張</button><button class="btn" id="lb-close" type="button">關閉</button></div></dialog>
+<script>
+/* ===== 資料區：之後新增作品，只要加在這裡 ===== */
+const SITE={name:"方碧蓮",title:"AI LINE 貼圖創作心得",
+ question:"這次 AI LINE 貼圖創作，帶給自己最大的收穫是什麼？",
+ mainLine:"大人跟小孩，看得都很開心！",heroImg:"assets/02.png",
+ heroAlt:"小男孩比大拇指，背後有金色光芒"};
+const MENU=[{id:"home",icon:"🏠",label:"首頁"},{id:"why",icon:"🌱",label:"初心"},{id:"how",icon:"🛠️",label:"歷程"},{id:"works",icon:"🖼️",label:"作品"},{id:"use",icon:"📱",label:"用起來"}];
+const WHY={tag:"01｜WHY — 創作初心",pull:"終於能夠完成。感覺非常開心！",paras:[
+"能來上課，學習製作貼圖，從簡單的到複雜的，按著老師教的步驟，還有學生助教們的指導，終於能夠完成。感覺非常開心！",
+"製作了不少的靜態與動態的貼圖，因為可以用手機完成。就把手上可以找到的個人、與家人的照片，拿來當作人物主角，加上各種不同的問候語，還有人物的不同造型，讓製作出來的貼圖，呈現出不一樣的樣貌。",
+"最後我還是選擇用孫子的相片呈現出來的貼圖，比較可愛。大人跟小孩，看得都很開心！"]};
+const HOW={tag:"02｜HOW — 創作歷程",pull:"一回生兩回熟",parasA:[
+"製作過程，真的是一回生兩回熟，還是要多花時間去演練，相信終會成為高手的。當然如果有電腦來協助，就能事半功倍了。",
+"製作過程中，由於Chat GPT免費版，有一天能提供數量提供的限額，就會改由Gimini來協助，更能感受兩種AI軟體的不同，也很感恩，提供我們更多學習的機會，了解它們的區別。"],
+ sub:"成果展示：",parasB:[
+"把完成的貼圖，再送去拍貼販售，下載成為自己特有的問候貼圖，可以跟家人與朋友分享，一方面可以覺得很有成就感，可以跟同學一起觀摩學習，也許改天也能製作更精美的貼圖。",
+"我兒子還說，如果能製作出更好的貼圖販售分享，或許未來，也可以成為自己的一項被動收入吧！"]};
+const STICKERS=[
+{f:"02.png",alt:"小男孩比大拇指，背後有金色光芒"},{f:"06.png",alt:"小男孩比大拇指，旁邊有星星"},
+{f:"08.png",alt:"小男孩捧著紅色愛心"},{f:"05.png",alt:"小男孩張開雙手，周圍有愛心與小花"},
+{f:"07.png",alt:"小男孩雙手合十，旁邊有「平安」二字與白鴿"},{f:"01.png",alt:"穿紅色唐裝的小男孩，旁有燈籠與煙火"},
+{f:"03.png",alt:"小男孩打哈欠，一手摀嘴、一手舉起"},{f:"00_封面.png",alt:"小男孩雙手托腮，頭上有雨雲，表情難過"}];
+const SETS=[{f:"8-碧蓮.jpg",title:"祝福2026",alt:"「祝福2026」貼圖組在 LINE Store 的畫面"},
+{f:"8-碧蓮1.jpg",title:"可愛小菩薩",alt:"「可愛小菩薩」貼圖組在 LINE Store 的畫面"}];
+const PHOTOS=[{f:"1021起_碧蓮方_01.jpg",cls:"ph1",alt:"在教室裡，拿著手機展示貼圖",cap:"在教室裡，拿著手機展示貼圖"},
+{f:"1021起_碧蓮方_02.jpg",cls:"ph2",alt:"微笑拿著手機，螢幕上是貼圖列",cap:"微笑拿著手機，螢幕上是貼圖列"}];
+const VIDEOS=[{f:"1021起_碧蓮方_03.mp4",cap:"在 LINE 聊天室裡滑動貼圖列，播放小男孩的動態貼圖"},
+{f:"1021起_碧蓮方_04.mp4",cap:"手機貼圖列裡，一位灰白頭髮的長者卡通角色在動"}];
+/* ===== 繪製 ===== */
+const A=f=>"assets/"+encodeURI(f);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const P=a=>a.map(t=>`<p>${esc(t)}</p>`).join("");
+const nextBtn=id=>`<p class="next"><a class="btn" href="#${id}">看下一段</a></p>`;
+const html=`
+<section id="home" aria-labelledby="h1">
+ <img class="hero-img" src="${A(SITE.heroImg.replace('assets/',''))}" alt="${SITE.heroAlt}" width="480" height="480">
+ <p class="q">${esc(SITE.question)}</p>
+ <h1 class="main-line" id="h1">${esc(SITE.mainLine)}</h1>
+ <p class="byline">${SITE.name}｜${SITE.title}</p>
+ <a class="btn" href="#works">看看貼圖牆</a>
+</section>
+<section id="why" aria-labelledby="t-why"><h2 id="t-why">${WHY.tag}</h2>
+ <blockquote class="pull" style="margin-left:0">${esc(WHY.pull)}</blockquote>${P(WHY.paras)}${nextBtn("how")}</section>
+<section id="how" aria-labelledby="t-how"><h2 id="t-how">${HOW.tag}</h2>
+ <blockquote class="pull" style="margin-left:0">${esc(HOW.pull)}</blockquote>${P(HOW.parasA)}
+ <h3>${HOW.sub}</h3>${P(HOW.parasB)}${nextBtn("works")}</section>
+<section id="works" aria-labelledby="t-w"><h2 id="t-w">貼圖牆</h2>
+ <p class="sub">點一下貼圖，可以放大看</p>
+ <ul class="wall">${STICKERS.map((s,i)=>`<li><button type="button" data-i="${i}" aria-label="放大：${esc(s.alt)}"><img src="${A(s.f)}" alt="${esc(s.alt)}" width="480" height="480"></button></li>`).join("")}</ul>
+ <div class="twoup">${SETS.map(s=>`<figure class="fig"><img class="full" src="${A(s.f)}" alt="${esc(s.alt)}"><figcaption>${esc(s.title)}</figcaption></figure>`).join("")}</div>
+ ${nextBtn("use")}</section>
+<section id="use" aria-labelledby="t-u"><h2 id="t-u">用起來的樣子</h2>
+ <div class="twoup">${PHOTOS.map(p=>`<figure class="fig"><div class="crop ${p.cls}"><img src="${A(p.f)}" alt="${esc(p.alt)}"></div><figcaption>${esc(p.cap)}</figcaption></figure>`).join("")}</div>
+ <div class="vids">${VIDEOS.map(v=>`<figure class="fig"><video controls playsinline preload="metadata" src="${A(v.f)}" aria-label="${esc(v.cap)}">您的瀏覽器不支援影片播放。</video><figcaption>${esc(v.cap)}</figcaption></figure>`).join("")}</div>
+ <p class="next"><a class="btn" href="#home">回到首頁</a></p></section>
+<footer>${SITE.name}｜${SITE.title}</footer>`;
+document.getElementById("app").innerHTML=html;
+const menu=document.getElementById("menu");
+menu.innerHTML=MENU.map(m=>`<li><a href="#${m.id}" data-id="${m.id}"><span aria-hidden="true">${m.icon}</span>${m.label}</a></li>`).join("");
+const links=[...menu.querySelectorAll("a")];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.setAttribute("aria-current",String(l.dataset.id===e.target.id)))}),{rootMargin:"-40% 0px -55% 0px"});
+MENU.forEach(m=>io.observe(document.getElementById(m.id)));
+/* lightbox */
+const lb=document.getElementById("lb");let cur=0;
+const show=i=>{cur=(i+STICKERS.length)%STICKERS.length;const s=STICKERS[cur];document.getElementById("lb-img").src=A(s.f);document.getElementById("lb-img").alt=s.alt;document.getElementById("lb-cap").textContent=s.alt};
+document.querySelector(".wall").addEventListener("click",e=>{const b=e.target.closest("button");if(b){show(+b.dataset.i);lb.showModal()}});
+document.getElementById("lb-prev").onclick=()=>show(cur-1);
+document.getElementById("lb-next").onclick=()=>show(cur+1);
+document.getElementById("lb-close").onclick=()=>lb.close();
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+/* theme */
+const root=document.documentElement,tb=document.getElementById("theme");
+try{const t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(e){}
+tb.onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;root.dataset.theme=dark?"light":"dark";try{localStorage.setItem("theme",root.dataset.theme)}catch(e){}};
+</script>
+</body>
+</html>
